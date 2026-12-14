@@ -1,0 +1,12 @@
+# Never send secrets or local build output into the image build context
+.env*
+!.env.local.example
+node_modules
+.next
+.git
+.github
+.verify
+*.log
+coverage
+Dockerfile
+.dockerignore
